@@ -1,25 +1,19 @@
-# AI/ML Kaggle Notebooks — First 10 Valid
+# AI/ML Kaggle Notebooks
 
-Downloaded from Kaggle (Your Work, Recently Run order) on 2026-12-17.
-Selected as valid: complete project, executed with outputs/results. Duplicates, untitled drafts, failed and incomplete notebooks were skipped.
+A curated collection of notebooks from my Kaggle work — NLP, computer vision, LLM/RAG, medical imaging and machine learning experiments with real datasets and measured results.
 
-## Notebooks
-1. FinSight Notebook — `finsight-notebook.ipynb` (66 KB)
-2. dialect bn — `dialect-bn.ipynb` (2970 KB)
-3. AB BPE 2 — `ab-bpe-2.ipynb` (113 KB)
-4. Trans-GCN — `trans-gcn.ipynb` (104 KB)
-5. ocular, left, right, individual, pretrain — `ocular-left-right-individual-pretrain.ipynb` (148 KB)
-6. 3D modeling — `3d-modeling.ipynb` (15 KB)
-7. BARCA-Net — `barca-net.ipynb` (321 KB)
-8. cbr1 new — `cbr1-new.ipynb` (318 KB)
-9. banglachem-T5 advancee — `banglachem-t5-advancee.ipynb` (134 KB)
-10. baba.ai — `baba-ai.ipynb` (143 KB)
+## What's inside
 
-## Skipped in this batch (12)
-- 6 auto-named untitled drafts (notebook1f9d943053, notebook150f5c49d8, notebook4596378d84, notebook33504709ff, notebook9d7cf1add1, notebookd6ed0fbd91)
-- AB BPE — earlier duplicate of AB BPE 2
-- ocular LR, Pretrain, 5 hy strategy — run failed
-- Packly AI — setup failed, incomplete
-- OcuXAI-Net — owned by another user, shared with Rakib
-- BARCA-Net + robust — run failed; successful BARCA-Net kept instead
-- baba ai voice — never executed, no outputs
+- **NLP & LLM:** Bangla hallucination detection, BanglaChem-T5, proverb understanding, summarization, LLM-as-judge evaluations etc
+- **Computer Vision:** NailDCMNet, fish/banana/jute/rose leaf disease, facial expression, banknote classification etc
+- **Medical AI:** ThyMambaNet, CBR-Net, FracAtlas, osteoporosis, ECG + NLP fusion, color blindness restoration etc
+- **Apps & Agents:** BanglaDocs RAG, baba.ai voice assistant, FinSight, TTS and voice studio experiments etc
+
+## How to use
+
+Open any notebook on Kaggle (GPU T4, Internet ON) or run it locally with the dataset paths updated. Each notebook is self-contained with its training, evaluation and outputs.
+
+## Author
+
+**Abu Bakar Rakib** — AI/ML Engineer (in preparation), CSE, IUBAT
+[GitHub](https://github.com/Abu-Bakar-Rakib) · [LinkedIn](https://www.linkedin.com/in/abu-bakar-rakib-9182b9290/) · [Portfolio](https://abu-bakar-rakib.github.io/Abu-Bakar-Rakib/)
